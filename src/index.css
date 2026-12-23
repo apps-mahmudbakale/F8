@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* F8 palette — cinematic editorial luxury */
+  --color-plum-950: #151316;   /* near black — cinematic sections */
+  --color-plum-900: #1e1a22;
+  --color-plum-800: #2a2333;
+  --color-plum-700: #3b1d5e;   /* deep plum */
+  --color-plum-600: #55307a;
+  --color-plum-500: #6d42a0;
+
+  --color-ember-200: #ffd9b8;
+  --color-ember-300: #ffb37a;
+  --color-ember-400: #ff9a5c;
+  --color-ember-500: #ff7a3d;  /* ember orange */
+  --color-ember-600: #e85f22;
+
+  --color-iris-300: #c9b3f2;
+  --color-iris-400: #a98fe0;
+  --color-iris-500: #8b6fd8;
+
+  --color-cream-50: #f4efe9;   /* warm ivory */
+  --color-cream-100: #ece5dc;
+  --color-cream-200: #d9d0c5;
+  --color-cream-400: #817b79;  /* muted neutral */
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-plum-950 text-cream-50 font-sans antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-ember-500);
+  color: var(--color-plum-950);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-plum-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-plum-700);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-plum-600);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px color-mix(in srgb, var(--color-cream-50) 35%, transparent);
+  color: transparent;
+}
+
+/* Shared section heading rhythm */
+.eyebrow {
+  @apply mb-3 text-[11px] font-semibold tracking-[0.35em] uppercase;
+}

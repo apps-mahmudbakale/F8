@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(node)",
+      "Exec(npm create)",
+      "Exec(npm install)",
+      "Exec(npm ls)",
+      "Exec(npm run)",
+      "Exec(mv)",
+      "Exec(sed)",
+      "Exec(rm)",
+      "Exec(grep)",
+      "Exec(true)",
+      "Exec(curl)",
+      "Exec(ls)"
+    ]
+  }
+}
